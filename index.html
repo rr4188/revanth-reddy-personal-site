@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>Revanth Reddy — Personal Site</title>
+  <style>
+    :root{--paper:#f5f1e8;--ink:#202820;--muted:#687267;--green:#294c3b;--lime:#d6ed83;--line:#d9ddd1;--white:#fffdf8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 48px));margin:auto}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:750;letter-spacing:-.04em;font-size:19px;text-decoration:none}.brand span{color:#77934b}.nav{display:flex;gap:30px;font-size:13px;color:var(--muted)}.nav a{text-decoration:none}.nav a:hover{color:var(--ink)}
+    .hero{padding:91px 0 79px;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.17em;font-weight:750;color:#647d4d;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:25px;height:1px;background:#82985e}h1{font-size:clamp(54px,8vw,94px);line-height:.94;letter-spacing:-.075em;margin:24px 0 22px;font-weight:720}h1 em{font-family:Georgia,serif;font-weight:400;color:#70824e}.intro{font-size:17px;color:var(--muted);max-width:480px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.button{border:0;border-radius:999px;padding:13px 19px;font:650 13px inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:10px;transition:transform .18s,background .18s}.button:hover{transform:translateY(-2px)}.primary{background:var(--green);color:white}.primary:hover{background:#1d3c2d}.secondary{border:1px solid var(--line);background:transparent}.arrow{font-size:17px;line-height:0}
+    .portrait{height:340px;background:#dce6c8;border-radius:48% 48% 18px 18px;position:relative;overflow:hidden;display:grid;place-items:center}.portrait:before,.portrait:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(41,76,59,.2)}.portrait:before{width:260px;height:260px;top:34px;left:50%;transform:translateX(-50%)}.portrait:after{width:210px;height:210px;top:59px;left:50%;transform:translateX(-50%)}.sun{position:absolute;width:72px;height:72px;background:var(--lime);border-radius:50%;top:45px;right:48px}.figure{font-size:138px;z-index:1;margin-top:48px;filter:drop-shadow(0 8px 0 rgba(41,76,59,.08))}.portrait-note{position:absolute;bottom:20px;left:22px;font:italic 14px Georgia,serif;color:var(--green)}
+    .rule{border-top:1px solid var(--line)}.section{padding:37px 0 55px}.section-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:22px}.section-label{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);font-weight:750}.section h2{font-size:29px;letter-spacing:-.05em;margin:8px 0 0}.about{max-width:650px;font-size:15px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.card{background:var(--white);border:1px solid #e8e8de;border-radius:15px;padding:20px;min-height:137px}.card .num{color:#82985e;font-size:11px;font-weight:750;letter-spacing:.08em}.card h3{font-size:16px;letter-spacing:-.03em;margin:15px 0 5px}.card p{font-size:13px;color:var(--muted);margin:0}.contact{display:flex;justify-content:space-between;align-items:center;padding:31px 0 45px}.contact h2{font-size:24px;letter-spacing:-.045em;margin:0}.contact p{color:var(--muted);font-size:13px;margin:5px 0 0}.contact a{text-decoration:none}.footer{border-top:1px solid var(--line);padding:16px 0 24px;display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
+    dialog{width:min(620px,calc(100% - 28px));max-height:calc(100dvh - 24px);overflow-y:auto;padding:0;border:1px solid rgba(32,40,32,.14);border-radius:20px;background:#fffdf8;color:var(--ink);box-shadow:0 24px 90px #17251b55}dialog::backdrop{background:#13251bd1;backdrop-filter:blur(5px)}.game-head{padding:18px 20px;display:flex;align-items:center;justify-content:space-between}.game-title{font-weight:750;letter-spacing:-.03em}.game-sub{font-size:12px;color:var(--muted)}.close{border:1px solid var(--line);background:transparent;border-radius:50%;width:38px;height:38px;font-size:19px;cursor:pointer;flex:0 0 auto}.game-stage{position:relative;margin:0 16px 16px;border-radius:13px;overflow:hidden;background:#a8dce0;touch-action:manipulation}.game-stage canvas{display:block;width:100%;height:auto}.game-overlay{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px}.game-overlay[hidden]{display:none}.game-card{background:#fffdf8eb;padding:21px 27px;border-radius:16px;box-shadow:0 8px 25px #18444a20}.game-card h3{margin:0 0 5px;font-size:23px;letter-spacing:-.05em}.game-card p{margin:0 0 14px;color:var(--muted);font-size:13px}.game-card .button{margin:auto}.score{position:absolute;top:13px;left:0;right:0;text-align:center;font-weight:800;font-size:32px;color:white;text-shadow:0 2px 4px #244b55;pointer-events:none}.game-foot{padding:0 20px 18px;color:var(--muted);font-size:11px;text-align:center}
+    @media(max-width:700px){.wrap{width:min(100% - 34px,540px)}.topbar{height:67px}.nav{gap:16px;font-size:12px}.hero{padding:clamp(32px,8vh,60px) 0 50px;grid-template-columns:1fr;gap:32px}.hero-copy{order:1}.portrait{order:0;height:245px;width:min(100%,380px);margin:auto}.figure{font-size:105px}.portrait:before{width:215px;height:215px;top:15px}.portrait:after{width:175px;height:175px;top:35px}.sun{width:55px;height:55px}.hero h1{font-size:clamp(48px,11vw,67px);margin-top:18px}.intro{font-size:15px}.cards{grid-template-columns:1fr}.card{min-height:unset}.section{padding:29px 0 39px}.contact{align-items:flex-start;gap:18px;flex-direction:column}.contact .button{max-width:100%;overflow-wrap:anywhere}.footer{gap:12px;flex-wrap:wrap}.button{min-height:44px}.game-head{padding:12px 14px}.game-stage{margin:0 10px 12px}.game-overlay{padding:12px}.game-card{padding:18px 20px;max-width:100%}.game-foot{padding:0 12px 14px;font-size:10px}}
+    @media(max-width:380px){.wrap{width:calc(100% - 28px)}.nav{gap:12px}.hero h1{font-size:clamp(43px,10.5vw,48px)}.actions{align-items:stretch;flex-direction:column}.actions .button{justify-content:center;width:100%}.section h2{font-size:25px}.game-stage{margin-right:8px;margin-left:8px}.game-card h3{font-size:20px}}
+    @media(max-height:520px) and (orientation:landscape){.hero{padding-top:24px;padding-bottom:28px;grid-template-columns:1fr 230px;gap:24px}.hero-copy{order:0}.portrait{order:1;height:220px}.hero h1{font-size:48px;margin:12px 0}.intro{margin-bottom:16px}.game-stage canvas{max-height:50vh;width:auto;max-width:100%;margin:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#top">Revanth<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#contact">Say hello</a></nav>
+  </header>
+  <main id="top">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Designer, maker & curious human</div>
+        <h1>Hi, I’m<br><em>Revanth Reddy.</em></h1>
+        <p class="intro">I’m a PhD student studying signal processing in biomedical engineering.</p>
+        <div class="actions"><a class="button primary" href="#about">A little about me <span class="arrow">↘</span></a><button class="button secondary" id="open-game">Take a tiny break <span class="arrow">↗</span></button></div>
+      </div>
+      <div class="portrait" aria-label="Playful illustration of a person"><div class="sun"></div><div class="figure" aria-hidden="true">🧑🏻‍🎨</div><div class="portrait-note">usually making something</div></div>
+    </section>
+    <section class="rule" id="about"><div class="wrap section"><div class="section-head"><div><div class="section-label">A bit about me</div><h2>Good work, good people, good questions.</h2></div></div><p class="about">I’m a PhD student studying signal processing in biomedical engineering. My work explores how signal processing can help us better understand biomedical data and support human health.</p></div></section>
+    <section class="rule" id="contact"><div class="wrap contact"><div><h2>Have something in mind?</h2><p>I’d love to hear what you’re working on.</p></div><a class="button primary" href="mailto:rr4188@nyu.edu">rr4188@nyu.edu <span class="arrow">↗</span></a></div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> Revanth Reddy</span><span>Made with curiosity <span aria-hidden="true">✳</span></span></footer>
+  <dialog id="game-dialog" aria-label="Flappy Bird game">
+    <div class="game-head"><div><div class="game-title">One more try?</div><div class="game-sub">A tiny flappy bird game</div></div><button class="close" id="close-game" aria-label="Close game">×</button></div>
+    <div class="game-stage" id="game-stage"><canvas id="game" width="560" height="360" aria-label="Flappy Bird game canvas"></canvas><div class="score" id="score">0</div><div class="game-overlay" id="game-overlay"><div class="game-card"><h3 id="game-message">Ready, bird?</h3><p id="game-hint">Tap, click, or press Space to flap.</p><button class="button primary" id="start-game">Play now <span class="arrow">↗</span></button></div></div></div>
+    <div class="game-foot">Click, tap, or press Space to flap · Esc to close</div>
+  </dialog>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const dialog=document.getElementById('game-dialog'),canvas=document.getElementById('game'),ctx=canvas.getContext('2d'),overlay=document.getElementById('game-overlay'),scoreEl=document.getElementById('score'),messageEl=document.getElementById('game-message'),hintEl=document.getElementById('game-hint'),startBtn=document.getElementById('start-game');
+    let bird,pipes,score,state='ready',frame=0,raf=0;
+    const W=canvas.width,H=canvas.height,ground=32;
+    function reset(){bird={x:130,y:150,vy:0,r:13};pipes=[];score=0;frame=0;scoreEl.textContent='0';state='ready';messageEl.textContent='Ready, bird?';hintEl.textContent='Tap, click, or press Space to flap.';startBtn.textContent='Play now ↗';overlay.hidden=false;draw()}
+    function begin(){if(state==='over')reset();state='playing';overlay.hidden=true;bird.vy=-5.6;cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)}
+    function flap(){if(!dialog.open)return;if(state==='ready'||state==='over'){begin();return}if(state==='playing')bird.vy=-5.6}
+    function addPipe(){const gap=132,top=35+Math.random()*(H-ground-gap-70);pipes.push({x:W+30,top, gap,scored:false})}
+    function hit(){state='over';messageEl.textContent='Nice try!';hintEl.textContent=`You flew past ${score} ${score===1?'pipe':'pipes'}. Give it another go?`;startBtn.textContent='Play again ↗';overlay.hidden=false}
+    function tick(){if(state!=='playing')return;frame++;if(frame%94===1)addPipe();bird.vy+=.28;bird.y+=bird.vy;
+      for(const p of pipes){p.x-=2.7;if(!p.scored&&p.x+58<bird.x){p.scored=true;score++;scoreEl.textContent=score}}
+      pipes=pipes.filter(p=>p.x>-65);if(bird.y+bird.r>H-ground||bird.y-bird.r<0)hit();
+      for(const p of pipes){const within=bird.x+bird.r>p.x&&bird.x-bird.r<p.x+58;if(within&&(bird.y-bird.r<p.top||bird.y+bird.r>p.top+p.gap))hit()}
+      draw();if(state==='playing')raf=requestAnimationFrame(tick)}
+    function draw(){ctx.clearRect(0,0,W,H);const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,'#a7dfe2');sky.addColorStop(1,'#d8f0dc');ctx.fillStyle=sky;ctx.fillRect(0,0,W,H);
+      ctx.fillStyle='#ffffff77';ctx.beginPath();ctx.ellipse(100,62,35,10,0,0,7);ctx.ellipse(125,58,23,14,0,0,7);ctx.ellipse(146,63,27,9,0,0,7);ctx.fill();ctx.beginPath();ctx.ellipse(390,104,29,9,0,0,7);ctx.ellipse(413,100,21,13,0,0,7);ctx.ellipse(431,105,23,8,0,0,7);ctx.fill();
+      for(const p of pipes){ctx.fillStyle='#57945b';ctx.fillRect(p.x,0,58,p.top);ctx.fillRect(p.x-5,p.top-17,68,17);ctx.fillRect(p.x,p.top+p.gap,58,H-ground-p.top-p.gap);ctx.fillRect(p.x-5,p.top+p.gap,68,17);ctx.fillStyle='#70ad6c';ctx.fillRect(p.x+8,0,8,p.top-17);ctx.fillRect(p.x+8,p.top+p.gap+17,8,H-ground-p.top-p.gap)}
+      ctx.fillStyle='#e7d6a6';ctx.fillRect(0,H-ground,W,ground);ctx.fillStyle='#8aaf67';ctx.fillRect(0,H-ground,W,6);ctx.fillStyle='#c7b47b';for(let x=4;x<W;x+=26)ctx.fillRect(x,H-ground+14,12,3);
+      ctx.save();ctx.translate(bird.x,bird.y);ctx.rotate(Math.min(.55,Math.max(-.45,bird.vy*.055)));ctx.fillStyle='#f5bf54';ctx.beginPath();ctx.ellipse(0,0,15,12,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(7,-5,5,0,7);ctx.fill();ctx.fillStyle='#263b34';ctx.beginPath();ctx.arc(9,-5,2,0,7);ctx.fill();ctx.fillStyle='#ed8d52';ctx.beginPath();ctx.moveTo(13,1);ctx.lineTo(23,4);ctx.lineTo(13,7);ctx.fill();ctx.fillStyle='#fff0c2';ctx.beginPath();ctx.ellipse(-4,4,6,3,-.4,0,7);ctx.fill();ctx.restore()}
+    document.getElementById('open-game').addEventListener('click',()=>{dialog.showModal();reset()});document.getElementById('close-game').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{state='ready';cancelAnimationFrame(raf)});startBtn.addEventListener('click',begin);document.getElementById('game-stage').addEventListener('pointerdown',e=>{if(e.target!==startBtn)flap()});document.addEventListener('keydown',e=>{if(e.code==='Space'&&dialog.open){e.preventDefault();flap()}});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});reset();
+  </script>
+</body>
+</html>
